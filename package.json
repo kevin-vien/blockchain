@@ -1,0 +1,25 @@
+{
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat run smart-contract/scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run smart-contract/scripts/deploy.js --network sepolia",
+    "deploy:mumbai": "hardhat run smart-contract/scripts/deploy.js --network mumbai",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "copy-abi": "node scripts/copy-abi.js"
+  },
+  "devDependencies": {
+  "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+  "@nomicfoundation/hardhat-ethers": "^3.0.5",
+ "@nomicfoundation/hardhat-network-helpers": "^1.0.11",
+  "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+  "@nomicfoundation/hardhat-verify": "^2.0.6",
+  "chai": "^4.3.10",
+  "dotenv": "^16.4.5",
+  "ethers": "^6.10.0",
+  "hardhat": "^2.26.5",
+  "hardhat-gas-reporter": "^2.2.1",
+  "solidity-coverage": "^0.8.9"
+}
+
+}
